@@ -1,0 +1,815 @@
+glottocode	name	family	macroarea	latitude	longitude	heldout_family	GB024e	GB263c	GB133
+abad1241	Abadi	aust1307	Papunesia	-9.03389	146.992	FALSE	0	1	1
+abar1238	Mungbam	atla1278	Africa	6.5805	10.2267	TRUE	0	1	0
+abua1245	Abu' Arapesh	nucl1708	Papunesia	-3.461612	142.917031	FALSE	0	1	0
+abun1252	Abun	abun1252	Papunesia	-0.57073	132.416	FALSE	0	1	0
+ache1245	Acheron	narr1279	Africa	10.8827	30.3187	FALSE	0	1	0
+achi1256	Achi	maya1287	North America	15.073	-90.3513	TRUE	1	0	0
+afar1241	Afar	afro1255	Africa	12.2281	41.8083	FALSE	1	1	1
+aghe1239	Aghem	atla1278	Africa	6.38956	10.0807	TRUE	0	1	0
+aghu1255	Aghu	nucl1709	Papunesia	-6.34674	140.043	FALSE	0	1	1
+ainu1240	Hokkaido Ainu	ainu1252	Eurasia	43.633654	142.46167	FALSE	1	1	1
+ajab1235	Aja (Benin)	atla1278	Africa	7.06634	1.64992	TRUE	0	1	0
+akab1249	Akabea	grea1241	Eurasia	12.3782	92.7818	FALSE	0	0	1
+alac1244	Alacatlatzala Mixtec	otom1299	North America	17.25	-98.58	FALSE	1	0	0
+aleu1260	Aleut	eski1264	North America	52.1228	-174.29	FALSE	1	1	1
+amam1246	Amam	kuni1270	Papunesia	-7.9	146.92	FALSE	0	1	1
+ambo1250	Ambonese Malay	aust1307	Papunesia	-3.71342	128.184	FALSE	0	1	0
+amha1245	Amharic	afro1255	Africa	11.708182	39.543456	FALSE	1	1	1
+amri1238	Amri Karbi	sino1245	Eurasia	26.024	91.482	FALSE	0	1	0
+anei1239	Aneityum	aust1307	Papunesia	-20.1864	169.825	FALSE	0	1	0
+anga1288	Angami Naga	sino1245	Eurasia	25.6841	93.8668	FALSE	0	1	1
+anta1255	Antankarana Malagasy	aust1307	Africa	-13.2164	49.2402	FALSE	0	0	1
+anuu1241	Anu-Hkongso	sino1245	Eurasia	21.5	93.05	FALSE	0	1	0
+arak1252	Araki	aust1307	Papunesia	-15.632997	166.952542	FALSE	0	1	0
+area1240	'Are'are	aust1307	Papunesia	-9.20699	161.158	FALSE	1	0	0
+arig1246	Arigidi	atla1278	Africa	7.56324	5.89556	TRUE	1	0	0
+arop1243	Arop-Lokep	aust1307	Papunesia	-5.31671	147.103	FALSE	0	1	0
+assi1247	Assiniboine	siou1252	North America	49.2923	-106.068	FALSE	0	1	1
+atak1252	Atakapa	atak1252	North America	30.9121	-93.0827	FALSE	0	1	1
+atay1247	Atayal	aust1307	Papunesia	24.5209	121.388	FALSE	1	1	0
+auye1238	Auye	nucl1709	Papunesia	-3.43705	136.096	FALSE	0	1	1
+avat1244	Avatime	atla1278	Africa	6.8688	0.41314	TRUE	0	1	0
+awad1244	Awad Bing	aust1307	Papunesia	-5.59896	146.355	FALSE	0	1	1
+awar1249	Awar	ramu1234	Papunesia	-4.13554	144.836	FALSE	0	1	1
+awtu1239	Awtuw	sepi1257	Papunesia	-3.53129	141.928	FALSE	0	1	1
+axam1237	Axamb	aust1307	Papunesia	-16.4838	167.707	FALSE	0	1	0
+axiy1235	Axi Yi	sino1245	Eurasia	24.6009	103.713	FALSE	0	1	1
+ayac1239	Ayacucho Quechua	quec1387	South America	-13.84714	-74.32246	FALSE	1	1	1
+azha1235	Azha	sino1245	Eurasia	23.9	104.15	FALSE	0	1	1
+baba1266	Babanki	atla1278	Africa	5.97863	10.2869	TRUE	0	1	0
+baba1268	Babatana	aust1307	Papunesia	-7.22281	157.149	FALSE	1	1	0
+babi1235	Witsuwit'en-Babine	atha1245	North America	55.0997	-126.41	FALSE	1	0	1
+bafa1247	Bafaw-Balong	atla1278	Africa	4.53307	9.522	TRUE	0	1	0
+bafi1243	Bafia	atla1278	Africa	4.72603	11.0982	TRUE	0	1	0
+baga1272	Baga Sitemu	atla1278	Africa	10.4793	-14.4756	TRUE	0	1	0
+bagi1246	Bagirmi	cent2225	Africa	11.52392	14.769495	FALSE	0	1	0
+baki1244	Baki	aust1307	Papunesia	-16.7096	168.165	FALSE	0	1	0
+bali1278	Balinese	aust1307	Papunesia	-8.35714	115.075	FALSE	1	0	0
+bamb1262	Bambassi	maoo1243	Africa	9.82554	34.6522	FALSE	1	1	1
+bamb1269	Bambara	mand1469	Africa	12.9	-7.65	FALSE	0	1	1
+bang1363	Bangime	bang1363	Africa	14.8116	-3.77092	TRUE	0	1	1
+bang1369	Bangru	sino1245	Eurasia	27.95	93.15	FALSE	0	1	1
+bara1357	Baraamu	sino1245	Eurasia	28.3768	85.0584	FALSE	1	1	1
+bare1279	Barain	afro1255	Africa	10.970124	17.911727	FALSE	1	1	0
+bash1264	Bashkir	turk1311	Eurasia	53.59671	56.55937	FALSE	1	1	1
+bats1242	Bats	nakh1245	Eurasia	42.1806	45.344	FALSE	1	0	1
+bawm1236	Bawm Chin	sino1245	Eurasia	22.44052333	92.92553	FALSE	0	1	1
+bayb1234	Baybayanon	aust1307	Papunesia	10.6956	124.8086	FALSE	1	0	0
+bebe1248	Bebele	atla1278	Africa	4.78874	12.824	TRUE	0	1	0
+beka1241	Riuk Bekati'	aust1307	Papunesia	1.3307	109.576	FALSE	1	1	0
+bekw1241	Bekwarra	atla1278	Africa	6.73737	8.86489	TRUE	0	1	0
+bela1254	Belarusian	indo1319	Eurasia	53.2307	25.6038	FALSE	1	0	0
+belh1239	Belhariya	sino1245	Eurasia	26.9972	87.2783	FALSE	1	1	1
+bemb1257	Bemba (Zambia)	atla1278	Africa	-10.6122	29.2993	TRUE	0	0	0
+bent1238	Ben Tey Dogon	dogo1299	Africa	14.78	-2.94	FALSE	0	1	1
+bezh1248	Bezhta	nakh1245	Eurasia	42.1206	46.0332	FALSE	1	1	1
+bhoj1244	Bhojpuri	indo1319	Eurasia	26.458455	84.817115	FALSE	1	0	1
+biaf1240	Biafada	atla1278	Africa	11.467	-15.1347	TRUE	0	0	0
+bian1252	Biangai	kuni1270	Papunesia	-7.33882	146.765	FALSE	0	1	1
+bier1244	Bierebo	aust1307	Papunesia	-16.6663	168.154	FALSE	0	1	0
+bini1246	Bini	atla1278	Africa	6.40701	5.70426	TRUE	0	1	0
+bisl1239	Bislama	indo1319	Papunesia	-15.4	166.89	FALSE	1	1	0
+blan1242	Blang	aust1305	Eurasia	22.0092	99.7405	TRUE	0	1	0
+bodo1267	Bodo Gadaba	aust1305	Eurasia	18.3857	82.771	TRUE	1	0	1
+bodo1269	Bodo-Mech	sino1245	Eurasia	26.1	92	FALSE	0	1	1
+boka1249	Bokar-Ramo	sino1245	Eurasia	28.61433	94.066429	FALSE	0	1	1
+boly1239	Bolyu	aust1305	Eurasia	24.7013	104.955	TRUE	1	1	0
+bomk1234	Bom-Kim	atla1278	Africa	9.27518	-11.59696	TRUE	0	0	1
+bong1285	Bongo	cent2225	Africa	7.4145	27.9918	FALSE	0	1	0
+bong1289	Bonggi	aust1307	Papunesia	7.29249	117.174	FALSE	1	1	0
+bord1248	Border Kuna	chib1249	South America	7.92993	-77.1664	FALSE	0	1	1
+boro1282	Bororo	boro1281	South America	-16.6029	-55.2004	TRUE	0	0	1
+boto1242	Botolan Sambal	aust1307	Papunesia	15.2315	120.164	FALSE	1	0	0
+bret1244	Breton	indo1319	Eurasia	48.2452	-3.78934	FALSE	1	0	0
+bube1242	Bube	atla1278	Africa	3.53638	8.68929	TRUE	1	0	0
+budu1265	Buduma	afro1255	Africa	13.0692	14.4492	FALSE	0	1	0
+bujh1238	Bujhyal	sino1245	Eurasia	28.0084	84.5068	FALSE	1	1	1
+bulu1251	Bulu (Cameroon)	atla1278	Africa	3.16141	11.6365	TRUE	0	1	0
+bund1253	Bundeli	indo1319	Eurasia	24.8982	78.9542	FALSE	1	0	1
+bure1242	Bure	afro1255	Africa	10.4603	10.4554	FALSE	0	1	0
+burj1242	Burji	afro1255	Africa	4.44624	38.4646	FALSE	1	1	1
+buru1296	Burushaski	buru1296	Eurasia	36.2161	74.8236	FALSE	1	1	1
+buwa1243	Buwal	afro1255	Africa	10.6151	13.8838	FALSE	0	1	0
+byan1241	Byangsi	sino1245	Eurasia	29.92002	80.63653	FALSE	1	0	1
+cacu1241	Kakua	kaku1242	South America	0.88778	-69.5659	TRUE	1	1	1
+camp1261	Campidanese Sardinian	indo1319	Eurasia	39.0566	9.03935	FALSE	1	0	0
+cane1242	Canela-Krah<U+00F4>	nucl1710	South America	-6.10712	-45.1299	FALSE	0	0	1
+caom1238	Cao Miao	taik1256	Eurasia	26.2236	109.547	FALSE	1	1	0
+cavi1250	Cavine<U+00F1>a	pano1259	South America	-13.3544	-66.6277	FALSE	1	0	1
+cent2050	Central Kanuri	saha1256	Africa	11.8	13.13	FALSE	0	0	1
+cent2090	Central Tagbanwa	aust1307	Papunesia	10.6519	119.338	FALSE	1	0	NA
+cent2126	Central Okinawan	japo1237	Eurasia	26.14854	127.7816	FALSE	1	1	1
+cent2142	Central Aymara	ayma1253	South America	-17	-68.5	FALSE	1	1	1
+cent2150	Central Tunebo	chib1249	South America	6.8867	-72.097	FALSE	0	1	1
+chak1270	Chak	sino1245	Eurasia	21.4134	92.5953	FALSE	0	1	1
+cham1312	Chamorro	aust1307	Papunesia	13.438011	144.74474	FALSE	1	0	0
+chan1313	Chang Naga	sino1245	Eurasia	26.4336	94.9536	FALSE	0	1	1
+chhi1245	Chintang	sino1245	Eurasia	26.961	87.1899	FALSE	1	1	1
+chip1241	Chippewa	algi1248	North America	47.347	-94.2738	FALSE	1	0	0
+chir1283	Chiru	sino1245	Eurasia	25.4643	94.4072	FALSE	0	1	1
+chit1248	Chitimacha	chit1248	North America	30.3386	-90.9123	FALSE	0	1	1
+chol1284	Chol<U+00F3>n	hibi1242	South America	-9.23129	-75.9621	FALSE	1	1	1
+chuv1255	Chuvash	turk1311	Eurasia	55.48701	47.16298	FALSE	1	1	1
+cici1237	Cicipu	atla1278	Africa	11.0417	5.54073	TRUE	0	1	0
+clas1249	Classical-Middle Armenian	indo1319	Eurasia	38.592316	41.346422	FALSE	1	0	1
+clas1250	Classical Nahuatl	utoa1244	North America	19.72	-96.97	FALSE	1	0	0
+coah1252	Coahuilteco	coah1252	North America	28.2589	-97.89	FALSE	0	1	1
+colu1241	Columbia-Wenatchi	sali1255	North America	48.217	-118.454	FALSE	1	0	0
+coma1245	Comanche	utoa1244	North America	34	-101	FALSE	1	0	1
+coos1249	Hanis	coos1248	North America	43.4413	-124.16	TRUE	1	1	0
+copa1237	Copala Triqui	otom1299	North America	17.1541	-97.9826	FALSE	1	1	0
+copt1239	Coptic	afro1255	Africa	29.472	31.2053	FALSE	0	0	0
+cowl1242	Cowlitz	sali1255	North America	46.4167	-122.917	FALSE	1	0	0
+crim1257	Crimean Tatar	turk1311	Eurasia	45	34.08	FALSE	1	1	1
+cros1244	Cross River Mbembe	atla1278	Africa	6.16926	8.23592	TRUE	0	1	NA
+crow1244	Crow	siou1252	North America	45.368	-107.874	FALSE	0	1	1
+cusc1236	Cusco Quechua	quec1387	South America	-14.0853	-71.7663	FALSE	1	0	1
+dagi1241	Dagik	narr1279	Africa	10.583	29.9404	FALSE	0	1	0
+dana1252	Danau	aust1305	Eurasia	20.4957	96.998	TRUE	0	1	0
+dand1238	Dandami Maria	drav1251	Eurasia	18.7475	81.3598	FALSE	1	0	1
+dara1250	Darai	indo1319	Eurasia	27.8623	84.1357	FALSE	1	1	1
+darm1243	Darma	sino1245	Eurasia	29.8629	80.5439	FALSE	1	0	1
+daur1238	Dagur	mong1349	Eurasia	48	124	FALSE	1	1	1
+dera1248	Dera (Nigeria)	afro1255	Africa	10.072	12.0256	FALSE	0	1	0
+dhao1237	Dhao	aust1307	Papunesia	-10.8098	122.658	FALSE	0	1	0
+diga1241	Tawra	sino1245	Eurasia	28.4993	96.8803	FALSE	0	1	1
+digo1243	Digo	atla1278	Africa	-4.62101	39.1752	TRUE	0	1	0
+dima1251	Dimasa	sino1245	Eurasia	25.4198	93.1806	FALSE	0	1	1
+diri1252	Diriku-Shambyu	atla1278	Africa	-18.1681	20.6678	TRUE	0	1	0
+dong1285	Dongxiang	mong1349	Eurasia	35.66354	103.38952	FALSE	1	1	1
+dual1243	Duala	atla1278	Africa	4.10208	9.61877	TRUE	0	1	0
+dumi1241	Dumi	sino1245	Eurasia	27.45849	86.75699	FALSE	1	1	1
+dupa1235	Dupaninan Agta	aust1307	Papunesia	17.3748	122.188	FALSE	1	0	0
+dusn1237	Dusner	aust1307	Papunesia	-2.73859	134.391	FALSE	1	1	0
+dzon1239	Dzongkha	sino1245	Eurasia	27.410786	89.581604	FALSE	0	1	1
+east2447	East Futuna	aust1307	Papunesia	-14.278717	-178.137222	FALSE	1	1	0
+east2555	Eastern Bolivian Guaran<U+00ED>	tupi1275	South America	-20.42	-63.37	FALSE	1	0	1
+east2556	Eastern Highland Otomi	otom1299	North America	20.5991	-98.0978	FALSE	1	0	0
+east2773	Eastern Newari	sino1245	Eurasia	27.576985	86.033964	FALSE	0	1	1
+ekar1243	Ekari	nucl1709	Papunesia	-3.88974	136.018	FALSE	0	1	1
+elem1253	Eleme	atla1278	Africa	4.72964	7.267	TRUE	1	1	0
+elna1235	El Nayar Cora	utoa1244	North America	22.4099	-104.467	FALSE	1	0	0
+emae1237	Emae	aust1307	Papunesia	-17.052	168.399	FALSE	0	1	0
+embe1260	Ember<U+00E1>-Cat<U+00ED>o	choc1280	South America	7.52721	-76.7476	FALSE	0	1	1
+erzy1239	Erzya	ural1272	Eurasia	52.8548	45.3901	FALSE	1	0	0
+esan1238	Esan	atla1278	Africa	6.25685	6.33917	TRUE	0	0	0
+esse1238	Esselen	esse1238	North America	36.5473	-121.867	FALSE	1	0	1
+esto1258	Estonian	ural1272	Eurasia	58.55	25.82	FALSE	1	1	0
+eton1253	Eton-Mengisa	atla1278	Africa	4.21045	11.3935	TRUE	0	0	0
+even1260	Even	tung1282	Eurasia	70.6687	130.914	TRUE	1	1	1
+ewee1241	Ewe	atla1278	Africa	6.46061	0.814975	TRUE	0	1	0
+fala1243	Falam Chin	sino1245	Eurasia	23.78928333	92.32546333	FALSE	0	1	1
+fare1241	Farefare	atla1278	Africa	11.0918	-0.81109	TRUE	0	1	0
+fasu1242	Fasu	fasu1242	Papunesia	-6.62687	143.284	FALSE	0	1	1
+fefe1239	Fe'fe'	atla1278	Africa	5.18158	10.1442	TRUE	0	1	NA
+fili1244	Filipino	aust1307	Papunesia	12.265	123.464	FALSE	1	0	0
+fina1242	Eastern-Southern Bontok	aust1307	Papunesia	17.0319	121.11	FALSE	1	0	0
+finn1318	Finnish	ural1272	Eurasia	64.7628	25.5577	FALSE	1	0	0
+foii1241	Foi	east2499	Papunesia	-6.47258	143.495	FALSE	0	1	1
+fonn1241	Fon	atla1278	Africa	7.15484	1.66495	TRUE	0	1	0
+fuln1247	Fulni<U+00F4>	fuln1247	South America	-9.02591	-37.1402	FALSE	0	0	1
+gaam1241	Gaam	east2386	Africa	11.4674	33.9797	FALSE	0	1	0
+gaan1243	Ga'anda	afro1255	Africa	10.2955	12.6479	FALSE	0	1	0
+gade1242	Gade	atla1278	Africa	8.71139	7.49869	TRUE	0	1	0
+gaga1249	Gagauz	turk1311	Eurasia	44.59876	28.02769	FALSE	1	1	1
+gale1259	Galela	nort2923	Papunesia	2.31461	128.44	TRUE	0	1	1
+galo1242	Galo	sino1245	Eurasia	27.9805586	94.6884956	FALSE	1	1	1
+gamb1251	Gambera	worr1236	Australia	-14.29546	126.27131	FALSE	0	1	0
+gapa1238	Gapapaiwa	aust1307	Papunesia	-9.73317	149.854	FALSE	0	1	1
+garo1247	Garo	sino1245	Eurasia	25.2954	90.462	FALSE	0	1	1
+gata1239	Gata'	aust1305	Eurasia	18.6076	82.984	TRUE	1	1	1
+gbay1288	Kresh-Woro	kres1240	Africa	8.43391	25	FALSE	1	1	0
+geba1237	Geba Karen	sino1245	Eurasia	19.4991	96.9492	FALSE	0	1	0
+gebe1237	Gebe	aust1307	Papunesia	-0.07877	129.424	FALSE	0	1	0
+ghad1239	Ghadames	afro1255	Africa	30.1168	10.0165	FALSE	1	1	0
+gheg1238	Gheg Albanian	indo1319	Eurasia	42.317	21.3837	FALSE	1	0	0
+gida1247	Gidar	afro1255	Africa	9.874715	14.07845	FALSE	0	1	0
+glav1244	Glavda	afro1255	Africa	11.1334	13.8652	FALSE	0	0	0
+goem1240	Goemai	afro1255	Africa	8.74455	9.72453	FALSE	0	1	0
+golo1234	Golo	atla1278	Africa	7.75	26.85	TRUE	0	1	0
+guan1266	Khroskyabs	sino1245	Eurasia	31.5655	101.928	FALSE	0	1	1
+gube1234	Gubeeher-Gufangor-Gubelor	atla1278	Africa	12.56	-17.19	TRUE	0	0	0
+gude1246	Gude	afro1255	Africa	10.2138	13.403	FALSE	0	1	0
+guer1243	Guerrero Amuzgo	otom1299	North America	16.77226	-98.18953	FALSE	1	0	0
+guhu1244	Guhu-Samane	nucl1709	Papunesia	-7.99922	147.228	FALSE	0	1	1
+guro1248	Guro	mand1469	Africa	7.34954	-6.31154	FALSE	0	1	1
+guru1261	Gurung	sino1245	Eurasia	27.41687	86.28988	FALSE	0	1	1
+guru1271	Guruntum-Mbaaru	afro1255	Africa	9.87332	10.162	FALSE	0	1	0
+gyel1242	Gyele	atla1278	Africa	2.47457	10.2493	TRUE	0	0	0
+hadz1240	Hadza	hadz1240	Africa	-3.83115	35.0458	FALSE	0	0	1
+hait1244	Haitian	indo1319	North America	18.795135	-72.136115	FALSE	1	0	0
+hala1252	Halang	aust1305	Eurasia	14.7862	107.457	TRUE	0	1	0
+halh1238	Halh Mongolian	mong1349	Eurasia	48.32397	106.28874	FALSE	1	1	1
+halk1245	Halkomelem	sali1255	North America	49.250402	-122.443668	FALSE	1	0	0
+haus1257	Hausa	afro1255	Africa	11.1513	8.7804	FALSE	0	1	0
+hdii1240	Hdi	afro1255	Africa	10.942	13.6881	FALSE	0	1	0
+here1253	Herero	atla1278	Africa	-21.0231	20.5655	TRUE	0	1	0
+hind1269	Hindi	indo1319	Eurasia	25	77	FALSE	1	0	1
+hoaa1235	Amkoe	kxaa1236	Africa	-23.93447	24.69828	TRUE	0	1	0
+holo1240	Holoholo	atla1278	Africa	-5.37545	28.3274	TRUE	0	0	0
+hone1235	H<U+00F5>ne	atla1278	Africa	9.79715	10.9206	TRUE	0	1	0
+honi1244	Honi	sino1245	Eurasia	23.2074	101.886	FALSE	0	1	1
+huaa1248	East Taa	tuuu1241	Africa	-24.20022	20.79583	FALSE	0	0	0
+huli1244	Huli	nucl1709	Papunesia	-5.97212	142.963	FALSE	0	1	1
+humb1243	Humburi Senni Songhay	song1307	Africa	15.2948	-1.69301	FALSE	0	1	1
+hung1274	Hungarian	ural1272	Eurasia	46.90685857	19.65552714	FALSE	1	0	1
+iban1267	Ibanag	aust1307	Papunesia	17.4201	121.891	FALSE	1	1	0
+ibat1238	Ibatan	aust1307	Papunesia	18.9398	121.909	FALSE	1	0	0
+ibib1240	Ibibio	atla1278	Africa	5.15279	7.86688	TRUE	0	0	0
+ingr1248	Ingrian	ural1272	Eurasia	59.47403	29.71145	FALSE	1	0	0
+irar1238	Irarutu	aust1307	Papunesia	-2.94438	133.586	FALSE	0	1	0
+iris1253	Irish	indo1319	Eurasia	53.2186	-7.61509	FALSE	1	0	0
+isin1239	Isinai	aust1307	Papunesia	16.3299	121.12	FALSE	1	0	0
+itza1241	Itz<U+00E1>	maya1287	North America	17.0269	-89.8734	TRUE	1	1	0
+iumi1238	Iu Mien	hmon1336	Eurasia	20.83	101.17	FALSE	1	1	0
+iwal1237	Iwal	aust1307	Papunesia	-7.20938	146.983	FALSE	0	1	0
+jalk1242	Jalkunan	mand1469	Africa	10.5426	-5.21959	FALSE	0	1	1
+jams1239	Jamsay Dogon	dogo1299	Africa	14.1794	-2.57999	FALSE	0	1	1
+jara1266	Jarai	aust1307	Eurasia	13.6161	107.813	FALSE	1	1	0
+jede1239	Jedek	aust1305	Eurasia	5.3	101.75	TRUE	1	0	0
+jiba1237	Jiba	atla1278	Africa	9.26508	11.5099	TRUE	0	1	0
+jina1244	Jina	afro1255	Africa	11.3555	14.9611	FALSE	0	1	0
+juku1254	Jukun Takum	atla1278	Africa	7.20236	10.2576	TRUE	0	1	0
+kaba1281	Kaba	cent2225	Africa	7.64972	16.7344	FALSE	0	1	0
+kado1242	Kado	sino1245	Eurasia	21.5259	100.092	FALSE	0	1	1
+kaga1256	Kagayanen	aust1307	Papunesia	10.4656	119.872	FALSE	1	0	0
+kagf1238	Ut-Main	atla1278	Africa	11.5319	4.8387	TRUE	0	1	0
+kaki1249	Kaki Ae	kaki1249	Papunesia	-7.9946	145.816	FALSE	0	0	1
+kala1384	Kalanga	atla1278	Africa	-21.2887	27.401	TRUE	0	0	0
+kala1399	Kalaallisut	eski1264	North America	69.3761	-52.864	FALSE	0	0	1
+kali1308	Kalispel-Pend d'Oreille	sali1255	North America	47.5825	-114.19	FALSE	1	0	0
+kalm1243	Oirad-Kalmyk-Darkhat	mong1349	Eurasia	46.566667	45.316667	FALSE	1	1	1
+kamb1316	Kambaata	afro1255	Africa	7.37582	37.9088	FALSE	1	1	1
+kamm1249	Kam	atla1278	Africa	8.305	11.05611111	TRUE	0	1	0
+kamu1260	Kamula	kamu1264	Papunesia	-7.28798	142.639	TRUE	0	1	1
+kank1243	Kankanaey	aust1307	Papunesia	16.8548	120.689	FALSE	1	0	0
+kaon1241	Kaonde	atla1278	Africa	-12.4129	25.7646	TRUE	0	1	0
+kaqc1270	Kaqchikel	maya1287	North America	14.4662	-90.9881	TRUE	1	0	0
+kara1482	Kara (Central African Republic)	cent2225	Africa	9.99526	22.9947	FALSE	0	1	0
+kari1311	Kariti<U+00E2>na	tupi1275	South America	-9.37937	-64.1522	FALSE	1	1	0
+kash1277	Kashmiri	indo1319	Eurasia	34.166825	74.330455	FALSE	1	0	0
+katb1237	Avava	aust1307	Papunesia	-16.2701	167.484	FALSE	0	1	0
+kats1235	Katso	sino1245	Eurasia	24.6	102.4	FALSE	0	1	1
+kaya1315	Kayan Lahwi	sino1245	Eurasia	19.5183	97.4138	FALSE	0	1	0
+keap1239	Keapara	aust1307	Papunesia	-10.1342	147.95	FALSE	0	1	1
+keda1252	Kedang	aust1307	Papunesia	-8.23039	123.77	FALSE	0	1	NA
+kele1259	Keley-i Kallahan	aust1307	Papunesia	16.7099	121.035	FALSE	1	0	0
+keng1240	Kenga	cent2225	Africa	11.6816	18.1464	FALSE	0	1	0
+kens1248	Kensiu	aust1305	Eurasia	5.98085	101.026	TRUE	0	1	0
+kera1255	Kera	afro1255	Africa	9.88165	15.1419	FALSE	0	1	0
+kett1243	Ket	yeni1252	Eurasia	63.7551	87.5466	FALSE	1	0	1
+khak1248	Khakas	turk1311	Eurasia	50.73933	107.16939	FALSE	1	1	1
+khal1275	Khaling	sino1245	Eurasia	27.3912	87.5053	FALSE	1	1	1
+kham1282	Khams Tibetan	sino1245	Eurasia	31.9313	91.7062	FALSE	0	0	1
+khan1274	Kh<U+00E1>ng	aust1305	Eurasia	21.6624	103.736	TRUE	1	1	0
+khar1287	Kharia	aust1305	Eurasia	22.3571	84.3922	TRUE	1	1	NA
+khez1235	Khezha Naga	sino1245	Eurasia	25.7078	94.3114	FALSE	0	1	1
+khva1239	Khwarshi-Inkhoqwari	nakh1245	Eurasia	42.2743	45.9977	FALSE	1	1	1
+kich1262	K'iche'	maya1287	North America	14.5278	-91.1696	TRUE	1	0	0
+kima1246	Kimaama	kolo1268	Papunesia	-8.01899	138.355	FALSE	0	1	1
+kimm1246	Kim	atla1278	Africa	9.79442	15.8936	TRUE	0	1	0
+kiow1266	Kiowa	kiow1265	North America	34.9403	-98.9042	FALSE	1	0	1
+klam1254	Klamath-Modoc	klam1254	North America	42.5861	-121.704	TRUE	1	0	1
+koho1244	Koho	aust1305	Eurasia	11.6444	108.057	TRUE	1	1	0
+koir1240	Koireng	sino1245	Eurasia	25.2857	94.2141	FALSE	0	0	1
+kola1285	Kola	aust1307	Papunesia	-5.48833	134.592	FALSE	0	0	0
+komc1235	Kom (Cameroon)	atla1278	Africa	6.2596	10.3348	TRUE	0	1	0
+komi1268	Komi-Zyrian	ural1272	Eurasia	64.0527	54.946	FALSE	1	0	0
+komi1269	Komi-Permyak	ural1272	Eurasia	59.6602	54.7959	FALSE	1	0	0
+konk1267	Konkan Marathi	indo1319	Eurasia	18.404	73.994	FALSE	1	1	1
+kony1248	Konyak Naga	sino1245	Eurasia	26.6823	95.0598	FALSE	1	1	1
+kore1280	Korean	kore1284	Eurasia	37.54	126.98	FALSE	0	1	1
+kork1243	Korku	aust1305	Eurasia	21.8358	77.5541	TRUE	1	1	1
+koro1298	Koromf<U+00E9>	atla1278	Africa	14.046	-1.96187	TRUE	0	1	0
+koyr1240	Koyra Chiini Songhay	song1307	Africa	16.192	-3.73962	FALSE	0	1	0
+koyr1242	Koyraboro Senni Songhai	song1307	Africa	16.9634	-0.55187	FALSE	0	1	1
+kron1241	Krongo	kadu1256	Africa	10.514	30.003	FALSE	0	1	0
+kryt1240	Kryz	nakh1245	Eurasia	41.1811	48.1846	FALSE	1	1	1
+kuii1252	Kui (India)	drav1251	Eurasia	19.2043	83.5859	FALSE	1	1	1
+kumz1235	Kumzari	indo1319	Eurasia	26.1602	56.4202	FALSE	1	1	1
+kuna1268	Kunama	kuna1268	Africa	14.5879	37.5292	FALSE	0	1	1
+kute1248	Kutep	atla1278	Africa	7.07479	10.0916	TRUE	0	1	0
+kwaz1243	Kwaza	kwaz1243	South America	-11.6667	-61.1833	FALSE	0	0	0
+kweg1241	Kwegu	surm1244	Africa	5.40416	36.1702	FALSE	0	0	0
+kxoe1243	Kxoe	khoe1240	Africa	-16.59051	22.599835	FALSE	1	1	1
+laal1242	Laal	laal1242	Africa	10.0063	17.6143	FALSE	0	0	0
+labu1248	Labu	aust1307	Papunesia	-6.75	146.903	FALSE	0	1	0
+lagw1237	Lagwan	afro1255	Africa	11.5592	14.9884	FALSE	0	1	0
+lahu1253	Lahu	sino1245	Eurasia	21.2701	100.214	FALSE	0	1	1
+lakk1252	Lak	nakh1245	Eurasia	42.1328	47.0809	FALSE	1	0	1
+lama1288	Lamang	afro1255	Africa	11.0243	13.7362	FALSE	0	1	0
+lame1260	Lamenu	aust1307	Papunesia	-16.6098	168.171	FALSE	0	1	0
+lang1320	Langi	atla1278	Africa	-4.71413	35.9517	TRUE	0	1	0
+lave1249	Brao	aust1305	Eurasia	14.5994	107.008	TRUE	0	1	0
+lavu1241	Lavukaleve	lavu1241	Papunesia	-9.05569	159.119	FALSE	0	1	1
+lele1276	Lele (Chad)	afro1255	Africa	9.158	15.81149	FALSE	0	1	0
+lese1243	Lese	cent2225	Africa	1.3	29.3	FALSE	0	0	NA
+lewo1242	Lewo	aust1307	Papunesia	-16.7612	168.334	FALSE	0	1	0
+lezg1247	Lezgian	nakh1245	Eurasia	41.5157	47.8951	FALSE	1	0	1
+liji1238	Lijili	atla1278	Africa	8.52193	8.35562	TRUE	0	1	0
+limb1266	Limbu	sino1245	Eurasia	27.2703	87.8859	FALSE	1	1	1
+lith1251	Lithuanian	indo1319	Eurasia	55.1429	23.9601	FALSE	1	0	1
+livv1243	Livvi	ural1272	Eurasia	61.6565	29.0726	FALSE	1	0	0
+livv1244	Liv	ural1272	Eurasia	57.566	22.0262	FALSE	1	1	0
+long1395	Longgu	aust1307	Papunesia	-9.75258	160.663	FALSE	1	1	0
+loth1237	Lotha Naga	sino1245	Eurasia	26.01396	94.04355	FALSE	0	1	1
+louu1245	Lou	aust1307	Papunesia	-2.38659	147.346	FALSE	0	1	0
+lowl1260	Lowland Oaxaca Chontal	tequ1244	North America	15.9497	-95.6876	FALSE	1	1	0
+lowl1265	Western Tarahumara	utoa1244	North America	27.3512	-108.0559	FALSE	1	0	1
+luan1263	Luang	aust1307	Papunesia	-8.18378	127.944	FALSE	0	1	0
+ludi1246	Ludian	ural1272	Eurasia	61.853	33.7346	FALSE	1	0	0
+lugb1240	Lugbara	cent2225	Africa	3.02245	30.8642	FALSE	0	1	0
+lugu1238	Luguru	atla1278	Africa	-6.86828	37.5557	TRUE	0	0	0
+lule1254	Lule Saami	ural1272	Eurasia	67.2759	17.8057	FALSE	1	0	0
+lumu1239	Lumun	narr1279	Africa	10.8308	30.253	FALSE	0	1	0
+luok1236	Luo (Kenya and Tanzania)	nilo1247	Africa	-0.93296	34.4896	FALSE	0	0	0
+lush1249	Mizo	sino1245	Eurasia	22.6138	92.6247	FALSE	0	1	1
+luva1239	Luvale	atla1278	Africa	-13.5382	22.2924	TRUE	0	0	0
+mace1250	Macedonian	indo1319	Eurasia	41.5957	21.7932	FALSE	1	0	0
+maco1239	Maco	sali1297	South America	4.5621	-66.5813	FALSE	0	0	1
+macu1260	Macuna	tuca1253	South America	-0.14459	-70.0749	TRUE	1	0	0
+maia1253	Maiani	nucl1709	Papunesia	-4.55066	145.239	FALSE	1	1	1
+maia1254	Maia	nucl1709	Papunesia	-4.50212	145.096	FALSE	0	1	1
+mais1250	Maisin	aust1307	Papunesia	-9.22853	148.731	FALSE	0	1	1
+mait1250	Maithili	indo1319	Eurasia	26.3817	86.2211	FALSE	1	0	1
+maja1242	Majang	surm1244	Africa	7.71	34.97	FALSE	0	1	0
+mala1522	Malayo	chib1249	South America	10.9286	-73.4056	FALSE	1	1	1
+male1297	Mal<U+00E9>ku Ja<U+00ED>ka	chib1249	North America	10.7485	-84.7318	FALSE	1	0	1
+mali1285	Malinaltepec Me'phaa	otom1299	North America	17.2122	-98.6322	FALSE	1	0	0
+malt1254	Maltese	afro1255	Eurasia	35.8884	14.4508	FALSE	1	0	0
+mama1275	Mamanwa	aust1307	Papunesia	9.44744	125.548	FALSE	1	0	0
+mamb1294	Mambai	atla1278	Africa	9.6121	14.0013	TRUE	0	0	0
+mamm1241	Mam	maya1287	North America	14.8034	-91.7231	TRUE	1	0	0
+mamv1243	Mamvu	cent2225	Africa	2.68167	28.9862	FALSE	0	1	1
+mand1436	Mandinka	mand1469	Africa	12.81652333	-15.65394667	FALSE	0	1	1
+mann1248	Mann	mand1469	Africa	7.04616	-8.86405	FALSE	0	1	1
+mapu1245	Mapudungun	arau1255	South America	-38.7392	-71.277	FALSE	1	1	0
+mara1378	Marathi	indo1319	Eurasia	17.9344	76.6665	FALSE	1	0	1
+mara1382	Mara Chin	sino1245	Eurasia	22.1138	93.0387	FALSE	0	1	1
+mara1396	Mararit	tama1329	Africa	14.087	21.6408	TRUE	1	0	1
+marg1265	Marghi Central	afro1255	Africa	10.93854	13.0521	FALSE	0	1	0
+mari1428	Marik	aust1307	Papunesia	-5.349	145.59	FALSE	0	1	1
+mars1254	Marshallese	aust1307	Papunesia	8.72	167.73	FALSE	0	1	0
+maru1249	Maru	sino1245	Eurasia	24.942535	99.8338	FALSE	0	1	1
+masa1322	Masana	afro1255	Africa	10.0606	15.4748	FALSE	0	1	0
+mask1242	Maskelynes	aust1307	Papunesia	-16.5073	167.818	FALSE	0	1	0
+mato1252	Mato	aust1307	Papunesia	-5.91639	146.859	FALSE	1	1	0
+maun1240	Mawng	iwai1246	Australia	-11.66	133.376	FALSE	1	0	1
+maxa1247	Maxakal<U+00ED>	nucl1710	South America	-16.9402	-40.7891	FALSE	0	0	1
+mayk1239	Maykulan	pama1250	Australia	-20.4352	140.481	FALSE	1	0	0
+maza1304	Mazagway	afro1255	Africa	10.175	13.6873	FALSE	0	1	0
+mbar1260	Mbara (Chad)	afro1255	Africa	10.91	15.54	FALSE	0	1	0
+mbay1241	Mbay	cent2225	Africa	8.23066	15.7328	FALSE	0	1	0
+mbya1239	Mby<U+00E1> Guaran<U+00ED>	tupi1275	South America	-26.0188	-52.711	FALSE	1	0	1
+meen1242	Me'en	surm1244	Africa	6.63207	35.6255	FALSE	0	1	0
+meke1243	Mekeo	aust1307	Papunesia	-8.23853	146.586	FALSE	0	1	1
+mele1250	Mele-Fila	aust1307	Papunesia	-17.6841	168.275	FALSE	0	1	0
+melo1242	Melo	gong1255	Africa	6.53916	36.811	TRUE	0	1	1
+mere1242	Merei	aust1307	Papunesia	-15.2839	166.905	FALSE	0	1	0
+mezo1235	Mezontla Popoloca	otom1299	North America	18.1442	-97.5879	FALSE	1	1	0
+mezq1235	Mezquital Otomi	otom1299	North America	20.2274	-99.5564	FALSE	1	0	0
+miju1243	Kman	sino1245	Eurasia	28.4732	97.0444	FALSE	0	1	1
+mikm1235	Mi'kmaq	algi1248	North America	46	-64	FALSE	1	0	1
+mila1245	Milang	sino1245	Eurasia	28.5539908	95.186127	FALSE	0	1	1
+mina1276	Mina (Cameroon)	afro1255	Africa	10.38053	13.84054	FALSE	0	1	0
+miri1266	Miriwung	jarr1235	Australia	-16.3596	128.889	FALSE	1	0	1
+misk1235	M<U+00ED>skito	misu1242	North America	15.1576	-84.2942	FALSE	0	1	1
+miwa1242	Miwa	worr1236	Australia	-14.3484	126.921	FALSE	0	1	0
+mixt1426	Mixtepec Zapotec	otom1299	North America	16.1724	-96.2372	FALSE	1	0	0
+miya1266	Miya	afro1255	Africa	10.9234	9.71505	FALSE	0	1	1
+moba1244	Moba	atla1278	Africa	10.9496	0.159565	TRUE	0	1	0
+moii1235	Moi (Indonesia)	west1493	Papunesia	-0.96532	131.52	FALSE	0	1	0
+moke1242	Moken	aust1307	Eurasia	10.1474	98.6765	FALSE	0	1	0
+moki1238	Mokilese	aust1307	Papunesia	6.65651	159.776	FALSE	0	0	0
+mola1238	Molale	mola1238	North America	44.556	-122.857	FALSE	1	0	0
+monn1252	Mon	aust1305	Eurasia	15.49394	98.122465	TRUE	0	1	0
+mono1270	Mono (Democratic Republic of Congo)	atla1278	Africa	4.57915	19.8264	TRUE	0	1	0
+mopa1243	Mop<U+00E1>n Maya	maya1287	North America	16.3533	-89.0673	TRUE	1	0	0
+morm1235	Mor (Mor Islands)	aust1307	Papunesia	-2.87055	135.95	FALSE	0	1	0
+moro1285	Moro	heib1242	Africa	10.9194	30.2138	FALSE	0	1	0
+mose1249	Moset<U+00E9>n-Chiman<U+00E9>	mose1249	South America	-14.64448	-67.83756	TRUE	1	1	0
+motu1246	Motu	aust1307	Papunesia	-9.67492	147.424	FALSE	0	1	1
+movi1243	Movima	movi1243	South America	-13.8115	-65.6348	FALSE	1	0	0
+mpad1242	Mpade	afro1255	Africa	12.561391	14.446893	FALSE	0	1	0
+mpur1239	Mpur	mpur1239	Papunesia	-0.7489	133.166	FALSE	0	1	0
+munc1235	M<U+00FC>n Chin	sino1245	Eurasia	20.289	94.3929	FALSE	0	1	1
+mund1320	Mundari	aust1305	Eurasia	23.03	85.85	TRUE	1	1	1
+mund1325	Mundang	atla1278	Africa	9.83195	14.4751	TRUE	0	1	0
+mund1328	Mundabli-Mufu	atla1278	Africa	6.59969	10.2704	TRUE	0	1	0
+mund1330	Munduruk<U+00FA>	tupi1275	South America	-8.41095	-57.691	FALSE	1	1	1
+mwag1236	Mwaghavul	afro1255	Africa	9.47205	8.96522	FALSE	0	1	0
+mwan1250	Mwan	mand1469	Africa	7.87533	-5.94577	FALSE	0	1	1
+nalc1240	Nalca	nucl1709	Papunesia	-4.26068	139.883	FALSE	0	1	1
+nama1268	Namakura	aust1307	Papunesia	-16.8979	168.569	FALSE	0	1	0
+namu1246	Namuyi	sino1245	Eurasia	28.5909	101.898	FALSE	0	1	1
+nana1257	Nanai	tung1282	Eurasia	48.43426	134.79726	TRUE	1	1	1
+nand1266	Nandi	nilo1247	Africa	0.793737	35.408478	FALSE	0	1	0
+nawu1242	Nawuri	atla1278	Africa	8.45116	0.04947	TRUE	0	1	0
+naxi1245	Naxi	sino1245	Eurasia	27.5	100	FALSE	0	1	1
+ndog1248	Ndogo	atla1278	Africa	7.73028	27.5588	TRUE	0	1	0
+ndun1249	Ndunga	atla1278	Africa	2.3886	21.5755	TRUE	0	1	0
+negi1245	Negidal	tung1282	Eurasia	52.96584	139.20575	TRUE	1	1	1
+nepa1254	Nepali	indo1319	Eurasia	28	85	FALSE	1	1	1
+newa1246	Kathmandu Valley Newari	sino1245	Eurasia	27.67	85.326	FALSE	1	1	1
+nezp1238	Nez Perce	saha1239	North America	46.3073	-116.408	TRUE	1	0	1
+ngab1239	Ng<U+00E4>bere	chib1249	North America	8.8251	-82.3911	FALSE	0	1	1
+ngam1268	Ngambay	cent2225	Africa	8.57051	15.414	FALSE	0	1	0
+ngas1240	Ngas	afro1255	Africa	9.32042	9.46146	FALSE	0	1	0
+ngba1284	Ngbaka Ma'bo	atla1278	Africa	4	18.12	TRUE	0	1	0
+ngba1285	Ngbaka Minagende	atla1278	Africa	2.98887	18.994	TRUE	0	1	0
+ngeq1245	Kriang-Khlor	aust1305	Eurasia	15.6211	106.877	TRUE	1	1	0
+nhen1239	Nhengatu	tupi1275	South America	1.04503	-66.9646	FALSE	1	0	1
+nige1253	Hausa States Fulfulde	atla1278	Africa	10.9972	11.1188	TRUE	0	0	0
+nisg1240	Nisga'a	tsim1258	North America	55.199	-129.192	FALSE	1	1	0
+njan1240	Njanga	atla1278	Africa	6.41	11.51	TRUE	0	1	0
+noct1238	Nocte Naga	sino1245	Eurasia	27.152	95.3903	FALSE	1	1	1
+noon1242	Noon	atla1278	Africa	14.792	-16.9205	TRUE	0	0	0
+noon1243	Noone	atla1278	Africa	6.37256	10.5707	TRUE	0	1	0
+nort2671	North Saami	ural1272	Eurasia	68.725	22.1113	FALSE	1	0	0
+nort2690	Northern Uzbek	turk1311	Eurasia	40.886	69.211	FALSE	1	1	1
+nort2697	North Azerbaijani	turk1311	Eurasia	40.97768	46.4737	FALSE	1	1	1
+nort2722	Northern Qiang	sino1245	Eurasia	32.2766	103.192	FALSE	0	1	1
+nort2732	Northern Tujia	sino1245	Eurasia	29.3016	109.759	FALSE	0	1	1
+nort2774	Northern Ngbandi	atla1278	Africa	3.56357	21.85251	TRUE	0	1	0
+nort2775	Northwest Gbaya	atla1278	Africa	5.9503	15.2569	TRUE	0	1	0
+nort2845	North Marquesan	aust1307	Papunesia	-8.89412	-140.108	FALSE	1	0	0
+nort2847	North Tanna	aust1307	Papunesia	-19.3733	169.303	FALSE	0	0	0
+nort2954	Northern Paiute	utoa1244	North America	40.0799	-119.536	FALSE	1	0	1
+nort2957	Northern Puebla Nahuatl	utoa1244	North America	20.1356	-97.9814	FALSE	1	0	0
+nort2961	Northwestern Ojibwa	algi1248	North America	51.6192	-87.7862	FALSE	1	0	1
+nort2994	Northern Roglai	aust1307	Eurasia	12.1967	108.849	FALSE	1	1	0
+nort3047	North Giziga	afro1255	Africa	10.6755	14.219	FALSE	0	1	0
+nsen1242	Nsenga	atla1278	Africa	-15.3946	31.3544	TRUE	0	0	0
+nucl1240	Mumuye	atla1278	Africa	8.90347	11.71545	TRUE	0	1	0
+nucl1301	Turkish	turk1311	Eurasia	39.8667	32.8667	FALSE	1	1	1
+nucl1347	Wolof	atla1278	Africa	15.2534	-15.383	TRUE	1	0	0
+nucl1454	Yawa	yawa1259	Papunesia	-1.77196	136.263	TRUE	0	1	1
+nucl1595	Kwerba	kwer1242	Papunesia	-2.2137	138.486	FALSE	0	0	1
+nucl1622	Marind	anim1240	Papunesia	-8.15651	140.009	FALSE	1	1	1
+nucl1630	Barai	koia1260	Papunesia	-9.46246	147.899	FALSE	0	0	1
+nucl1643	Japanese	japo1237	Eurasia	35	135	FALSE	1	1	1
+nugu1242	Nugunu (Cameroon)	atla1278	Africa	4.63103	11.1837	TRUE	0	1	0
+nukn1238	Nukna	nucl1709	Papunesia	-6.0177	146.969	FALSE	0	1	0
+nung1282	Nung (Myanmar)	sino1245	Eurasia	27.2887	98.7333	FALSE	0	1	1
+nusu1239	Nusu	sino1245	Eurasia	26.7292	98.8801	FALSE	0	1	1
+nzak1246	Nzakambay	atla1278	Africa	7.66745	15.6675	TRUE	0	1	0
+obok1239	Obokuitai	lake1255	Papunesia	-2.88029	137.924	FALSE	0	1	1
+occi1239	Occitan	indo1319	Eurasia	44.1415	6.82979	FALSE	1	0	0
+okan1243	Okanagan	sali1255	North America	49.2745	-119.294	FALSE	1	1	0
+okoe1238	Oko-Eni-Osayen	atla1278	Africa	7.53908	6.15725	TRUE	0	1	0
+omie1241	<U+00D6>mie	koia1260	Papunesia	-9.03136	148.107	FALSE	0	0	1
+onon1246	Onondaga	iroq1247	North America	42.92	-76.12	TRUE	1	0	0
+orma1241	Orma	afro1255	Africa	-1.79489	39.60749	FALSE	0	1	1
+orok1267	Orokolo	nucl1580	Papunesia	-7.81309	145.34	FALSE	0	1	1
+orok1269	Orokaiva	nucl1709	Papunesia	-8.79019	148.09	FALSE	0	1	1
+otor1240	Otoro	heib1242	Africa	11.1187	30.573	FALSE	0	1	0
+otta1242	Ottawa	algi1248	North America	44.5988	-83.226	FALSE	1	0	0
+paam1238	Paama	aust1307	Papunesia	-16.47548	168.23693	FALSE	0	1	0
+pana1307	Panar<U+00E1>	nucl1710	South America	-10.58	-53	FALSE	1	0	0
+panj1256	Eastern Panjabi	indo1319	Eurasia	30.0368	75.6702	FALSE	1	0	1
+pano1254	Panoan Katuk<U+00ED>na	pano1259	South America	-7.97456	-71.56151	FALSE	0	0	1
+pano1255	Panobo	pano1259	South America	-7.16666	-75	FALSE	1	0	NA
+pare1266	Gorum-Parenga	aust1305	Eurasia	19.075	83.9723	TRUE	1	0	1
+pare1272	Parec<U+00ED>s	araw1281	South America	-14.5929	-57.4059	FALSE	1	0	1
+pate1247	Patep	aust1307	Papunesia	-6.91988	146.639	FALSE	0	1	0
+paul1238	Paulohi	aust1307	Papunesia	-3.25404	128.779	FALSE	0	1	0
+pawn1254	Pawnee	cadd1255	North America	36.2862	-96.8937	FALSE	1	0	0
+peer1241	Peere	atla1278	Africa	7.82186	12.2518	TRUE	0	1	0
+pela1242	Pela	sino1245	Eurasia	24.2142	97.9183	FALSE	0	1	1
+peng1244	Pengo	drav1251	Eurasia	19.3435	83.6552	FALSE	1	1	1
+peri1253	Peripheral Mongolian	mong1349	Eurasia	42.4208	110.157	FALSE	1	1	1
+phon1246	Phong-Kniang	aust1305	Eurasia	19.9622	104.088	TRUE	1	1	0
+pnar1238	Pnar	aust1305	Eurasia	24.8237	92.2628	TRUE	1	1	0
+poko1263	P<U+00F6>koot	nilo1247	Africa	1.57023	35.2318	FALSE	0	1	0
+poli1260	Polish	indo1319	Eurasia	51.8439	18.6255	FALSE	1	0	0
+pula1262	Pular	atla1278	Africa	12.1826	-12.7338	TRUE	0	0	0
+pula1263	Pulaar	atla1278	Africa	13.8694	-13.4482	TRUE	0	0	0
+puma1239	Puma	sino1245	Eurasia	27.0774	86.838	FALSE	1	1	1
+quap1242	Quapaw	siou1252	North America	34.15	-92	FALSE	0	1	1
+quer1236	Quer<U+00E9>taro Otomi	otom1299	North America	20.1396	-100.115	FALSE	1	0	0
+raut1239	Raute	sino1245	Eurasia	28.9518	81.1617	FALSE	1	1	1
+remb1250	Rembong-Wangka	aust1307	Papunesia	-8.53361	120.973	FALSE	0	1	0
+rikb1245	Rikbaktsa	nucl1710	South America	-11.1887	-58.1942	FALSE	0	1	1
+romb1245	Romblomanon	aust1307	Papunesia	12.4047	122.56	FALSE	1	0	0
+rong1264	Rongpo	sino1245	Eurasia	30.528	79.567	FALSE	1	1	1
+ronn1241	Ron	afro1255	Africa	9.3	9.02	FALSE	0	1	0
+roto1249	Rotokas	nort2933	Papunesia	-5.94339	155.154	FALSE	1	0	1
+rung1258	Runga	maba1274	Africa	9.7154	20.9945	FALSE	1	1	1
+russ1263	Russian	indo1319	Eurasia	59	50	FALSE	1	0	1
+russ1264	Russia Buriat	mong1349	Eurasia	50.85331	105.5637	FALSE	1	1	1
+rutu1240	Rutul	nakh1245	Eurasia	41.6187	47.3244	FALSE	1	1	1
+samb1305	Samba Leko	atla1278	Africa	8.19236	11.7366	TRUE	0	1	0
+samb1311	Sama Mum	atla1278	Africa	8.06905	11.7077	TRUE	1	1	0
+samo1305	Samoan	aust1307	Papunesia	-13.92	-171.83	FALSE	0	1	0
+sanb1242	San Blas Kuna	chib1249	South America	9.15686	-78.3075	FALSE	0	1	1
+sand1273	Sandawe	sand1273	Africa	-5.26918	35.4808	TRUE	0	1	1
+sand1278	San Dionisio del Mar Huave	huav1256	North America	16.3514	-94.7001	FALSE	1	1	0
+sani1269	Sani	sino1245	Eurasia	24.278	103.759	FALSE	0	1	1
+sanj1284	Western Tlacolula Valley Zapotec	otom1299	North America	17.0332	-96.5967	FALSE	1	1	0
+sant1436	Santa Mar<U+00ED>a Zacatepec Mixtec	otom1299	North America	16.7003	-97.9484	FALSE	1	0	0
+sapu1248	Sapuan	aust1305	Eurasia	15.3692	106.843	TRUE	0	1	0
+sara1321	Sara Kaba N<U+00E1><U+00E0>	cent2225	Africa	9.39388	19.2566	FALSE	0	1	0
+sara1327	Sarangani Manobo	aust1307	Papunesia	5.84903	125.499	FALSE	1	0	NA
+sara1340	Saramaccan	indo1319	South America	4.54729	-54.0238	FALSE	1	1	1
+sars1236	Sarsi	atha1245	North America	50.8822	-114.301	FALSE	1	0	1
+saya1246	Saya	afro1255	Africa	9.69441	9.71748	FALSE	0	1	1
+sela1259	Selaru	aust1307	Papunesia	-8.18376	130.961	FALSE	0	1	0
+seri1257	Seri	seri1257	North America	28.9877	-112.384	FALSE	0	1	1
+seve1240	Severn Ojibwa	algi1248	North America	53.9092	-89.9331	FALSE	1	0	NA
+sgaw1245	S'gaw Karen	sino1245	Eurasia	17.9872	97.7126	FALSE	0	1	0
+shan1283	Shanenawa	pano1259	South America	-8.00919	-73.3264	FALSE	0	0	1
+shaw1249	Shawnee	algi1248	North America	40	-83	FALSE	1	0	0
+shol1240	Sholaga	drav1251	Eurasia	11.9458	77.2211	FALSE	1	1	1
+shon1251	Shona	atla1278	Africa	-17.20849	29.75725	TRUE	0	1	0
+shor1247	Shor	turk1311	Eurasia	52.32607	88.4344	FALSE	1	1	1
+shos1248	Shoshoni	utoa1244	North America	41	-116	FALSE	1	0	1
+siam1242	Siamou	siam1242	Africa	10.998	-4.92143	FALSE	0	1	1
+sich1238	Sichuan Yi	sino1245	Eurasia	28.1947	102.121	FALSE	0	1	1
+sici1249	S<U+00EC>c<U+00EC>t<U+00E9> S<U+00E9>noufo	atla1278	Africa	11.1789	-5.28932	TRUE	0	1	1
+siee1239	Sie	aust1307	Papunesia	-18.8181	169.166	FALSE	0	1	0
+sier1248	Sierra Negra Nahuatl	utoa1244	North America	18.45	-96.9	FALSE	1	0	0
+sile1255	Sirva	nucl1709	Papunesia	-4.98243	145.225	FALSE	0	1	1
+sina1266	Sinaugoro	aust1307	Papunesia	-9.79791	147.861	FALSE	0	1	1
+sini1242	Sininkere	mand1469	Africa	13.7206	-0.78772	FALSE	0	1	1
+situ1238	Situ	sino1245	Eurasia	31.590536	102.660664	FALSE	0	1	1
+siwi1239	Siwi	afro1255	Africa	29.200415	25.519627	FALSE	1	1	0
+siyi1240	Sizang Chin	sino1245	Eurasia	23.8192	93.6884	FALSE	0	1	0
+slov1268	Slovenian	indo1319	Eurasia	46.2543	14.7766	FALSE	1	0	0
+soni1259	Soninke	mand1469	Africa	13.1273	-11.7178	FALSE	0	1	1
+sons1242	Sonsorol	aust1307	Papunesia	5.328596	132.221282	FALSE	1	0	0
+sora1254	Sora	aust1305	Eurasia	19.1213	84.19	TRUE	1	1	1
+sout1528	Serbian-Croatian-Bosnian	indo1319	Eurasia	44.15	18.81	FALSE	1	0	0
+sout2649	Southern Pashto	indo1319	Eurasia	31.5	65.7	FALSE	1	0	1
+sout2674	South Saami	ural1272	Eurasia	62.8801	13.7006	FALSE	1	0	1
+sout2728	Southern Qiang	sino1245	Eurasia	31.5392	103.384	FALSE	0	1	1
+sout2782	South Fali	atla1278	Africa	9.51408	13.6164	TRUE	0	1	0
+sout2807	Southern Sotho	atla1278	Africa	-28.78	27.89	TRUE	0	1	0
+sout2895	South Nuaulu	aust1307	Papunesia	-3.23411	129.148	FALSE	0	1	0
+sout2896	Eastern Atadei	aust1307	Papunesia	-8.49783	123.531	FALSE	0	0	0
+sout2912	Coastal-Virac Bikol	aust1307	Papunesia	13.6989	124.29	FALSE	1	0	0
+sout2954	Southern Amami-Oshima	japo1237	Eurasia	28.1955	129.28521	FALSE	0	1	1
+sout2989	Enxet Sur	leng1261	South America	-23.427556	-57.945626	FALSE	1	0	0
+sout2994	Southern Nambiku<U+00E1>ra	namb1299	South America	-14.3707	-59.5187	FALSE	0	0	1
+sout3236	Southern Gumuz	gumu1250	Africa	9.98	35.51	FALSE	0	1	1
+stan1289	Catalan	indo1319	Eurasia	41.453	1.569	FALSE	1	1	0
+sund1252	Sundanese	aust1307	Papunesia	-6.89708	107.106	FALSE	1	1	NA
+supy1237	Supyire Senoufo	atla1278	Africa	11.632	-5.87709	TRUE	0	1	1
+surs1246	Sursurunga	aust1307	Papunesia	-3.99078	152.768	FALSE	1	1	0
+susu1250	Susu	mand1469	Africa	10.4046	-13.3628	FALSE	0	1	NA
+tafi1243	Tafi	atla1278	Africa	6.79522	0.39875	TRUE	0	1	0
+tama1331	Tama (Chad)	tama1329	Africa	14.332	21.9951	TRUE	1	1	1
+tang1334	Tangut	sino1245	Eurasia	38.894904	102.246464	FALSE	0	1	1
+tang1373	Tangwang	sino1245	Eurasia	35.803799	103.54273	FALSE	1	1	1
+tari1263	Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber	afro1255	Africa	34.916974	-3.430616	FALSE	1	0	0
+tata1255	Tatar	turk1311	Eurasia	55.79592	49.11577	FALSE	1	1	1
+tata1257	Tatana	aust1307	Papunesia	5.49808	115.553	FALSE	1	0	0
+tawa1286	Tawallammat Tamajaq	afro1255	Africa	13.9878	4.47692	FALSE	0	0	0
+telu1262	Telugu	drav1251	Eurasia	16.4529	78.7024	FALSE	1	1	1
+temi1246	Temiar	aust1305	Eurasia	4.974	101.438	TRUE	1	1	0
+temo1245	Temoaya Otomi	otom1299	North America	19.6001	-99.6541	FALSE	1	0	0
+tene1248	Tengou-Togo Dogon	dogo1299	Africa	14.0675	-3.37158	FALSE	0	1	1
+tera1251	Tera	afro1255	Africa	11.0376	11.80953	FALSE	0	1	0
+teri1250	Teribe	chib1249	North America	9.067	-82.9631	FALSE	0	1	1
+tetu1246	Tetun Dili	aust1307	Papunesia	-8.58405	125.583	FALSE	0	1	0
+tezo1238	Tezoatl<U+00E1>n Mixtec	otom1299	North America	17.6155	-97.9002	FALSE	1	0	0
+thad1238	Thado Chin	sino1245	Eurasia	24.096	93.722	FALSE	0	1	1
+tibe1272	Tibetan	sino1245	Eurasia	28.3681	90.1872	FALSE	0	1	1
+ticu1245	Ticuna	ticu1244	South America	-3.66289	-69.8723	FALSE	1	0	1
+tief1242	Tiefo-Daramandugu	atla1278	Africa	10.7184	-4.52619	TRUE	0	1	0
+tief1244	Tiefo-Nyafogo-Numudara	atla1278	Africa	10.85	-4.45	TRUE	0	1	0
+tiga1245	Tigak	aust1307	Papunesia	-2.70951	150.893	FALSE	0	1	0
+tigo1236	Tigon Mbembe	atla1278	Africa	6.983995	10.70849	TRUE	0	1	0
+timn1235	Timne	atla1278	Africa	8.90294	-12.3331	TRUE	0	1	0
+tina1248	Tin<U+00E0> Sambal	aust1307	Papunesia	15.5797	120.095	FALSE	1	1	0
+tira1254	Tira	heib1242	Africa	11.0963	30.8092	FALSE	0	1	1
+tiri1258	Tiri-Mea	aust1307	Papunesia	-21.8147	165.792	FALSE	1	1	0
+tivv1240	Tiv	atla1278	Africa	6.88039	9.26287	TRUE	0	1	0
+toba1268	Toba-Enenlhet	leng1261	South America	-21.5474	-58.0158	FALSE	1	0	0
+tojo1241	Tojolabal	maya1287	North America	16.2572	-91.7825	TRUE	1	1	0
+tokp1240	Tok Pisin	indo1319	Papunesia	-9.41971	147.303	FALSE	1	1	0
+toma1245	Toma	mand1469	Africa	8.20383	-9.23439	FALSE	0	1	1
+tomm1242	Tommo So Dogon	dogo1299	Africa	14.756	-3.28	FALSE	0	1	1
+tond1249	Tondi Songway Kiini	song1307	Africa	15.262989	-2.816163	FALSE	0	1	1
+tong1318	Tonga (Zambia)	atla1278	Africa	-17.422325	27.103495	TRUE	0	0	0
+tosk1239	Northern Tosk Albanian	indo1319	Eurasia	41	20	FALSE	1	0	0
+tsat1238	Tsat	aust1307	Eurasia	18.3192	109.336	FALSE	1	1	0
+tsha1245	Tshangla	sino1245	Eurasia	27.3694	91.7741	FALSE	0	1	1
+tsis1238	Salka-Tsishingini	atla1278	Africa	10.2882	5.11073	TRUE	0	1	0
+tsix1234	Ts'ixa	khoe1240	Africa	-19.180953	23.998153	FALSE	1	1	1
+tson1249	Tsonga	atla1278	Africa	-23.5754	31.8105	TRUE	1	1	0
+tswa1255	Tswa	atla1278	Africa	-22.9891	32.4287	TRUE	0	1	0
+tuki1240	Tuki	atla1278	Africa	4.64348	11.5353	TRUE	0	1	0
+tule1245	Tule-Kaweah Yokuts	yoku1255	North America	36.05354	-118.768616	FALSE	1	0	1
+tumu1242	Tumulung Sisaala	atla1278	Africa	10.63451	-1.79707	TRUE	0	1	NA
+turk1304	Turkmen	turk1311	Eurasia	37.08719	59.17574	FALSE	1	1	1
+turk1308	Turkana	nilo1247	Africa	4.30688	35.7101	FALSE	0	1	0
+tusc1257	Tuscarora	iroq1247	North America	43.1303	-79.4214	TRUE	1	0	1
+tuvi1240	Tuvinian	turk1311	Eurasia	51.7	94.36667	FALSE	1	1	1
+tuwa1243	Tuwali Ifugao	aust1307	Papunesia	16.6646	121.113	FALSE	1	0	0
+tuwu1238	Tuwuli	atla1278	Africa	7.31095	0.38008	TRUE	0	1	0
+uduk1239	Uduk	koma1264	Africa	9.16012	34.2293	FALSE	0	1	1
+ugon1239	Ugong	sino1245	Eurasia	14.2408	100.098	FALSE	0	1	1
+ulch1241	Ulch	tung1282	Eurasia	51.85209	140.29045	TRUE	1	1	1
+ulwa1239	Ulwa	misu1242	North America	12.932292	-83.581467	FALSE	0	1	1
+umaa1242	Uma	aust1307	Papunesia	-1.70416	119.968	FALSE	0	0	0
+umbu1258	Umbu-Ungu	nucl1709	Papunesia	-5.9513	143.97	FALSE	0	1	1
+umes1235	Ume Saami	ural1272	Eurasia	64.6383	18.646	FALSE	1	0	1
+umii1235	Umiida-Unggarangu	worr1236	Australia	-16.559333	124.5	FALSE	0	1	0
+urar1246	Urarina	urar1246	South America	-4.44006	-75.4211	FALSE	1	1	0
+urim1252	Urim	nucl1708	Papunesia	-3.58018	142.653	FALSE	0	1	0
+urip1239	Uripiv-Wala-Rano-Atchin	aust1307	Papunesia	-16.00951	167.34643	FALSE	0	1	0
+veps1250	Veps	ural1272	Eurasia	60.3353	34.7865	FALSE	1	0	0
+vera1241	Vera'a	aust1307	Papunesia	-13.892528	167.428701	FALSE	0	1	0
+viet1252	Vietnamese	aust1305	Eurasia	20.681188	105.774071	TRUE	1	1	0
+vinm1237	Neve'ei	aust1307	Papunesia	-16.2253	167.427	FALSE	0	1	0
+voti1245	Votic	ural1272	Eurasia	59.3802	28.6235	FALSE	1	0	0
+waim1252	Waima'a	aust1307	Papunesia	-8.53416	126.317	FALSE	0	1	0
+waja1259	Waja	atla1278	Africa	9.91175	11.7206	TRUE	0	1	0
+wall1257	East Uvean	aust1307	Papunesia	-13.2903	-176.207	FALSE	0	0	0
+wand1267	Wandamen	aust1307	Papunesia	-2.25622	133.996	FALSE	1	1	0
+wand1278	Wandala	afro1255	Africa	11.3169	13.8996	FALSE	0	1	0
+wapp1239	Wappo	yuki1242	North America	38.25	-122.5	FALSE	0	1	1
+ware1255	Warekena do San Miguel	araw1281	South America	2.904099	-67.092099	FALSE	1	0	0
+wawa1246	Wawa	atla1278	Africa	6.68974	11.7802	TRUE	1	1	0
+waya1269	Wayana	cari1283	South America	2.77537	-54.4429	FALSE	1	0	1
+wels1247	Welsh	indo1319	Eurasia	52	-4	FALSE	1	0	0
+weri1253	Weri	kuni1270	Papunesia	-7.71834	146.914	FALSE	0	1	1
+west2369	Western Farsi	indo1319	Eurasia	32.9	53.3	FALSE	1	1	1
+west2466	Western Karaboro	atla1278	Africa	10.6298	-4.76482	TRUE	0	1	1
+west2555	Western Bukidnon Manobo	aust1307	Papunesia	7.6682	124.825	FALSE	1	1	0
+west2557	Western Subanon	aust1307	Papunesia	7.79964	122.341	FALSE	1	0	0
+west2594	Western Dani	nucl1709	Papunesia	-3.77127	138.217	FALSE	0	1	1
+west2615	Western Apache	atha1245	North America	33.8574	-110.123	FALSE	0	1	1
+west2644	Western Highland Chatino	otom1299	North America	16.2495	-97.3244	FALSE	1	1	0
+wikm1247	Wik-Mungkan	pama1250	Australia	-13.98051	141.81611	FALSE	0	1	1
+wila1240	Wilawila	worr1236	Australia	-14.9105	126.6	FALSE	0	1	0
+winj1235	Winjarumi	worr1236	Australia	-15.355178	124.539184	FALSE	0	1	0
+wiru1244	Wiru	wiru1244	Papunesia	-6.35863	144.214	FALSE	0	1	1
+woii1237	Woi	aust1307	Papunesia	-1.62746	135.484	FALSE	0	1	0
+wola1242	Wolaytta	gong1255	Africa	6.32668	37.7537	TRUE	0	1	1
+wood1236	Woods Cree	algi1248	North America	57	-99	FALSE	1	0	NA
+xamt1239	Xamtanga	afro1255	Africa	12.4479	38.8352	FALSE	1	1	1
+xara1244	X<U+00E2>r<U+00E2>c<U+00F9><U+00F9>	aust1307	Papunesia	-21.7034	165.996	FALSE	1	1	0
+xinc1242	Xinca-Chiquimulilla	xinc1237	North America	14.083301	-90.380259	FALSE	1	1	0
+xink1235	Xinka-Jumaytepeque	xinc1237	North America	14.341898	-90.256519	FALSE	1	1	0
+yaka1272	Yaka (Central African Republic)	atla1278	Africa	3.6515	17.2713	TRUE	0	1	0
+yaki1237	Northwest Sahaptin	saha1239	North America	46.2655	-120.756	TRUE	1	0	1
+yakk1236	Yakkha	sino1245	Eurasia	27.3714	87.9306	FALSE	1	1	1
+yaku1245	Sakha	turk1311	Eurasia	61.69744	133.98031	FALSE	1	1	1
+yale1246	Yale	yale1246	Papunesia	-3.79762	141.566	FALSE	0	1	1
+yami1254	Yami	aust1307	Papunesia	22.055	121.544	FALSE	1	1	0
+yami1256	Yaminahua	pano1259	South America	-9.8846	-71.5964	FALSE	0	1	1
+yaou1238	Yaour<U+00E9>	mand1469	Africa	6.95282	-5.57851	FALSE	0	1	1
+yapu1240	Yeri	nucl1708	Papunesia	-3.47256	142.436	FALSE	0	1	0
+yaqu1251	Yaqui	utoa1244	North America	29.9446	-110.681	FALSE	1	0	1
+yatz1235	Yatzachi Zapotec	otom1299	North America	17.1869	-96.284	FALSE	1	0	0
+yaul1241	Ulwa (Papua New Guinea)	kera1258	Papunesia	-4.39912	143.993	FALSE	0	1	1
+yawu1244	Yawuru	nyul1248	Australia	-18.004	122.693	TRUE	1	0	0
+yecu1235	Yecuatla Totonac	toto1251	North America	20.1765	-96.8741	FALSE	1	0	0
+yoga1237	Yogad	aust1307	Papunesia	16.7015	121.718	FALSE	1	0	0
+yoku1256	Northern Yokuts	yoku1255	North America	36.3167	-119.721	FALSE	1	0	1
+youn1235	Younuo Bunu	hmon1336	Eurasia	25.7638	110.474	FALSE	1	1	0
+yuca1254	Yucatec Maya	maya1287	North America	18.7757	-88.9567	TRUE	1	0	0
+yuch1247	Yuchi	yuch1247	North America	35.75	-86.75	FALSE	0	1	1
+yuec1235	Yue Chinese	sino1245	Eurasia	23	113	FALSE	1	1	0
+yulp1239	Yulparija	pama1250	Australia	-18.923519	122.370316	FALSE	0	1	1
+yulu1243	Yulu-Binga	cent2225	Africa	8.04124	23.6166	FALSE	0	1	0
+yuqu1240	Yuqui	tupi1275	South America	-16.7875	-64.9438	FALSE	0	1	1
+yuro1248	Yurok	algi1248	North America	41.3262	-123.824	FALSE	0	1	0
+zaca1241	Zacatl<U+00E1>n-Ahuacatl<U+00E1>n-Tepetzintla Nahuatl	utoa1244	North America	20.0581	-97.8974	FALSE	1	0	0
+zakh1243	Zakhring	sino1245	Eurasia	28.129	97.022	FALSE	0	1	1
+zani1235	Zaniza Zapotec	otom1299	North America	16.6804	-97.2876	FALSE	1	0	0
+zarm1239	Zarma	song1307	Africa	12.8554	2.41173	FALSE	0	1	1
+zaye1235	Lahta-Zayein Karen	sino1245	Eurasia	20.16	96.908	FALSE	0	0	0
+zeme1240	Zeme Naga	sino1245	Eurasia	25.3499	93.6463	FALSE	0	1	1
+zhab1238	Zhaba	sino1245	Eurasia	30.7416	100.983	FALSE	0	1	0
+zulg1242	Zulgo-Gemzek	afro1255	Africa	10.827	14.0578	FALSE	0	1	0
+akha1245	Akha	sino1245	Eurasia	21.2309	100.964	FALSE	0	1	1
+aona1235	Ao Naga	sino1245	Eurasia	26.3241	94.3824	FALSE	0	1	1
+awac1239	Awa-Cuaiquer	barb1265	South America	1.21652	-78.3401	FALSE	1	1	1
+cakf1236	Cakfem-Mushere	afro1255	Africa	9.00924	9.16071	FALSE	0	1	0
+cent2004	Central Bai	sino1245	Eurasia	26.1666	99.7052	FALSE	0	1	0
+cent2131	Central Tarahumara	utoa1244	North America	27.5648	-107.154	FALSE	1	0	1
+coat1243	Coatl<U+00E1>n Zapotec	otom1299	North America	16.1463	-96.7683	FALSE	1	1	0
+culi1244	Culina	araw1282	South America	-8.55268	-70.6648	FALSE	0	1	1
+daai1236	Daai Chin	sino1245	Eurasia	20.7347	93.7853	FALSE	0	1	1
+dhim1246	Dhimal	sino1245	Eurasia	26.6283	88.3798	FALSE	1	0	1
+domm1246	Dom	nucl1709	Papunesia	-6.03737	144.895	FALSE	0	1	1
+doro1266	Doromu-Koki	manu1261	Papunesia	-9.56687	147.986	FALSE	0	1	1
+east2332	Eastern Bru	aust1305	Eurasia	17.1311	105.671	TRUE	1	0	0
+fiji1243	Fijian	aust1307	Papunesia	-18	178.33	FALSE	1	1	0
+gant1244	Gants	nucl1709	Papunesia	-5.28113	144.771	FALSE	0	1	1
+gayo1244	Gayo	aust1307	Papunesia	4.3733	97.3456	FALSE	1	0	0
+gira1247	Girawa	nucl1709	Papunesia	-5.35342	145.423	FALSE	0	1	1
+gola1255	Gola	atla1278	Africa	7.06193	-10.8138	TRUE	0	0	0
+gugu1253	Gugu Badhun	pama1250	Australia	-18.4921	144.46	FALSE	0	0	1
+guiq1238	Guiqiong	sino1245	Eurasia	30.4803	102.128	FALSE	0	1	1
+hote1245	Hote	aust1307	Papunesia	-7.07708	146.869	FALSE	0	1	0
+isir1237	Isirawa	kwer1242	Papunesia	-1.88775	138.595	FALSE	0	1	1
+kana1286	Kanakanavu	aust1307	Papunesia	23.3235	120.887	FALSE	1	0	1
+kask1239	Kaska	atha1245	North America	61	-130	FALSE	0	1	1
+kava1241	Kavalan	aust1307	Papunesia	24.6947	121.645	FALSE	1	1	0
+kile1243	Kilen	tung1282	Eurasia	47.585	132.48	TRUE	1	1	1
+kwam1252	Kwamera	aust1307	Papunesia	-19.5954	169.442	FALSE	0	1	0
+kwom1262	Kwoma	sepi1257	Papunesia	-4.08721	142.664	FALSE	1	0	1
+lahu1252	Lahu Shi	sino1245	Eurasia	21.2078	100.97	FALSE	0	1	1
+lena1238	Lenakel	aust1307	Papunesia	-19.4763	169.261	FALSE	0	1	0
+maib1239	Maybrat-Karon	maib1239	Papunesia	-1.3679	132.591	FALSE	0	1	0
+mail1248	Mailu	mail1249	Papunesia	-10.3657	149.521	FALSE	0	1	0
+mani1235	Sougb	east1459	Papunesia	-1.49611	133.95	FALSE	0	1	0
+matu1261	Matukar	aust1307	Papunesia	-4.9078	145.779	FALSE	0	1	1
+melp1238	Melpa	nucl1709	Papunesia	-5.62644	144.34	FALSE	0	1	1
+midd1327	Middle Watut	aust1307	Papunesia	-6.88249	146.399126	FALSE	0	1	0
+musa1266	Aisi	nucl1709	Papunesia	-5.37407	145.197	FALSE	0	1	1
+nort2724	Northern Bai	sino1245	Eurasia	26.925	99.656	FALSE	0	1	0
+nucl1593	Kwomtari	kwom1263	Papunesia	-3.50718	141.488	FALSE	0	1	1
+nyul1247	Nyulnyul	nyul1248	Australia	-16.9129	122.851	TRUE	1	0	0
+onaa1245	Selk'nam	chon1288	South America	-54	-68.5	FALSE	1	0	0
+oroc1248	Oroch	tung1282	Eurasia	50.32354	137.85131	TRUE	1	1	1
+orok1265	Orok	tung1282	Eurasia	49.36393	143.12819	TRUE	1	1	1
+paco1243	Pacoh	aust1305	Eurasia	16.3353	107.094	TRUE	1	1	0
+quio1240	Quiotepec Chinantec	otom1299	North America	17.5621	-96.602	FALSE	1	0	0
+rian1263	Riantana	kolo1268	Papunesia	-7.50746	138.484	FALSE	0	0	1
+saba1263	Sabah Malay	aust1307	Papunesia	4.64808	117.024	FALSE	1	0	0
+sant1451	Santa Mar<U+00ED>a Quiegolani Zapotec	otom1299	North America	16.033	-96.0486	FALSE	1	0	0
+sauk1252	Ma Manda	nucl1709	Papunesia	-6.31958	146.759	FALSE	0	0	1
+sema1265	Semaq Beri	aust1305	Eurasia	4.1217	102.816	TRUE	1	1	0
+seme1247	Semelai	aust1305	Eurasia	2.82799	102.806	TRUE	1	1	0
+sioo1240	Sio	aust1307	Papunesia	-5.96037	147.353	FALSE	0	1	0
+sira1267	Sirayaic	aust1307	Papunesia	22.9777	120.315	FALSE	1	0	0
+sout2730	Southern Bai	sino1245	Eurasia	25.519	100.289	FALSE	0	1	0
+sout2856	Nafsan	aust1307	Papunesia	-17.7006	168.377	FALSE	0	1	1
+sout2869	Southwest Tanna	aust1307	Papunesia	-19.57953	169.35603	FALSE	0	1	0
+sumi1235	Sumi Naga	sino1245	Eurasia	25.9996	94.4235	FALSE	0	1	1
+tuka1248	Tukang Besi North	aust1307	Papunesia	-5.30994	123.578	FALSE	1	1	0
+wara1294	Anta-Komnzo-W<U+00E1>ra-W<U+00E9>r<U+00E8>-K<U+00E9>m<U+00E4>	more1255	Papunesia	-8.64917	141.52	FALSE	1	1	1
+warr1258	Warrwa	nyul1248	Australia	-17.0965	123.971	TRUE	1	0	0
+west2396	Western Lawa	aust1305	Eurasia	19.8678	99.2057	TRUE	0	0	0
+west2560	West Coast Bajau	aust1307	Papunesia	6.00631	116.124	FALSE	1	1	0
+wotu1240	Wotu	aust1307	Papunesia	-2.59593	120.9	FALSE	1	0	0
+yaum1237	Yau-Nungon	nucl1709	Papunesia	-6.08274	146.841	FALSE	0	0	1
+youl1235	Youle Jinuo	sino1245	Eurasia	22.0473	101.057	FALSE	0	1	1
+apat1240	Apatani	sino1245	Eurasia	27.1933	93.7284	FALSE	0	1	1
+cent2084	Central Cagayan Agta	aust1307	Papunesia	17.9571	121.857	FALSE	1	0	0
+cent2314	Central Chong	aust1305	Eurasia	12.608611	102.270556	TRUE	0	1	0
+qawa1238	Qawasqar	kawe1237	South America	-49.303195	-74.707536	FALSE	0	1	1
+soch1239	Sochiapam Chinantec	otom1299	North America	17.7985	-96.6079	FALSE	1	0	0
+aheu1239	Thavung	aust1305	Eurasia	17.7655	104.229	TRUE	0	1	0
+baim1244	Baima	sino1245	Eurasia	33.1001	103.952	FALSE	0	0	1
+chas1234	Chashan	sino1245	Eurasia	26.1	98.75	FALSE	0	1	1
+cosa1234	Cosao	sino1245	Eurasia	21.616667	101.566667	FALSE	0	1	1
+enuu1235	Enu	sino1245	Eurasia	22.95	101.85	FALSE	0	1	1
+hani1248	Hani	sino1245	Eurasia	22.67753	102.8516733	FALSE	0	1	1
+khmu1256	Khmu	aust1305	Eurasia	20.2463	101.671	TRUE	0	1	0
+kimm1245	Kim Mun	hmon1336	Eurasia	22.9856	105.024	FALSE	1	1	0
+lama1277	Lamaholot	aust1307	Papunesia	-8.36439	122.803	FALSE	0	1	0
+lara1260	Larantuka Malay	aust1307	Papunesia	-8.4746	122.7619	FALSE	0	1	0
+lave1248	Laven	aust1305	Eurasia	15.2726	106.322	TRUE	0	1	0
+lipo1242	Lipo	sino1245	Eurasia	25.226	101.302	FALSE	0	1	1
+phai1238	Prai	aust1305	Eurasia	19.0383	101.218	TRUE	0	1	0
+reja1241	Rejang Kayan	aust1307	Papunesia	2.71903	114.169	FALSE	1	1	0
+urak1238	Urak Lawoi'	aust1307	Eurasia	7.5258	99.0768	FALSE	0	1	0
+wuch1236	Wu Chinese	sino1245	Eurasia	29.8621	119.682	FALSE	1	1	0
+wusa1235	Wusa Nasu	sino1245	Eurasia	25.7707	102.367	FALSE	0	1	1
+aoua1234	A'ou	taik1256	Eurasia	26.8	105.85	FALSE	1	1	0
+buga1247	Bugan	aust1305	Eurasia	23.6124	104.963	TRUE	0	1	0
+cent1989	Central Khmer	aust1305	Eurasia	12.0515	105.015	TRUE	0	1	0
+east2342	Eastern Kayah	sino1245	Eurasia	19.8939	98.3359	FALSE	0	1	0
+kupa1239	Kupang Malay	aust1307	Papunesia	-10.2526	123.63	FALSE	0	1	0
+mand1415	Mandarin Chinese	sino1245	Eurasia	40.0209	116.228	FALSE	1	1	0
+ruch1235	Ruching Palaung	aust1305	Eurasia	21.6176	98.0915	TRUE	0	1	0
+adon1237	Adonara	aust1307	Papunesia	-8.32027	123.159	FALSE	0	1	0
+baba1267	Baba Malay	aust1307	Eurasia	1.75414	103.076	FALSE	1	1	0
+beta1252	Betawi	aust1307	Papunesia	-6.21174	107.022	FALSE	1	1	NA
+biao1253	Shidong Biao	taik1256	Eurasia	23.656	113.391	FALSE	1	1	0
+biao1254	Biao-Jiao Mien	hmon1336	Eurasia	25.5309	111.344	FALSE	1	1	0
+biao1256	Biao Mon	hmon1336	Eurasia	24.6451	113.469	FALSE	1	1	0
+biha1246	Bih	aust1307	Eurasia	12.483333	108.016667	FALSE	1	1	0
+bulo1242	Bulo Stieng	aust1305	Eurasia	11.9777	106.798	TRUE	0	1	0
+chon1284	Chong of Chanthaburi	aust1305	Eurasia	12.5218	102.514	TRUE	0	1	0
+chra1242	Chrau	aust1305	Eurasia	10.8021	107.293	TRUE	1	1	0
+dzao1238	Dzao Min	hmon1336	Eurasia	24.9754	112.326	FALSE	1	1	0
+east2330	Eastern Lawa	aust1305	Eurasia	19.0136	98.7613	TRUE	0	1	0
+iban1264	Iban	aust1307	Papunesia	2.09041	112.934	FALSE	1	0	0
+keoo1238	K<U+00E9>o	aust1307	Papunesia	-8.8704	121.256	FALSE	0	1	0
+kuyy1240	Kuy	aust1305	Eurasia	14.6698	104.911	TRUE	0	1	0
+lach1248	Lachi	taik1256	Eurasia	22.8549	104.776	FALSE	1	1	0
+lewo1244	Lewotobi	aust1307	Papunesia	-8.54573	122.747	FALSE	0	1	0
+mang1378	Mang	aust1305	Eurasia	21.4305	102.133	TRUE	0	1	0
+mlab1235	Mlabri	aust1305	Eurasia	18.5533	101.163	TRUE	0	1	0
+mokl1243	Moklen	aust1307	Eurasia	8.16761	98.3176	FALSE	0	1	0
+nort2684	Northern Khmer	aust1305	Eurasia	14.4674	103.863	TRUE	0	1	0
+nort2747	Northern Qiandong Miao	hmon1336	Eurasia	26.6338	108.162	FALSE	1	1	0
+nyah1250	Nyahkur	aust1305	Eurasia	15.8909	101.515	TRUE	0	1	0
+pahn1237	Pa-Hng	hmon1336	Eurasia	22.8049	105.165	FALSE	1	1	0
+para1301	South Wa	aust1305	Eurasia	22.8658	99.375	TRUE	0	1	0
+rade1240	Rade	aust1307	Eurasia	12.979	108.41	FALSE	1	1	0
+rapa1245	Mangaia-Old Rapa	aust1307	Papunesia	-27.6304	-144.338	FALSE	1	1	0
+reng1252	Rengao	aust1305	Eurasia	14.456	107.9459	TRUE	1	1	0
+ruma1248	Rumai Palaung	aust1305	Eurasia	23.6404	97.3172	TRUE	0	1	0
+shee1238	She	hmon1336	Eurasia	23.0399	114.814	FALSE	1	1	0
+sooo1254	S<U+00F4>	aust1305	Eurasia	16.9081	105.001	TRUE	0	1	0
+west2397	Western Bru	aust1305	Eurasia	16.4906	104.754	TRUE	0	1	0
+west2430	Western Xiangxi Miao	hmon1336	Eurasia	28.33	109.67	FALSE	1	1	0
+west2650	Western Cham	aust1307	Eurasia	12.4771	104.026	FALSE	0	1	0
